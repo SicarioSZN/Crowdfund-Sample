@@ -1,0 +1,14 @@
+node_modules/
+artifacts/
+cache/
+.env
+.DS_Store
+coverage
+coverage.json
+typechain
+typechain-types
+
+#Hardhat files
+
+
+
